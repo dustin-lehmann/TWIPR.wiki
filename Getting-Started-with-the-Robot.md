@@ -33,6 +33,6 @@ To start working with the robots you need:
 3. This should automatically open a browser window with the GUI
 4. Connect to the robot via ssh
 5. On the robot navigate to the software using `cd software`
-6. Execute the main script using `python3 ./main.py`
+6. Execute the main script using `python3 ./main.py` (on older versions `python3 ideenexpo.py`)
 7. The robot should appear in the list of robots in the host GUI
 8. Right-click on the robot and assign the controller
