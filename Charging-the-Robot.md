@@ -1,4 +1,4 @@
-# Old Power Management Board
+# Old Power Management Board (no battery cover, no orange side port)
 1. Turn power off on the robot
 2. Disconnect the battery cables from the Power management board (yellow XT-60 connector and white balancing connector). This can be a bit difficult at first.
 3. Connect the battery cables to the charger
@@ -8,7 +8,7 @@
 
 
 
-# New Power Management Board
+# New Power Management Board (battery cover, orange side port)
 1. Turn power off on the robot
 2. Unscrew the battery cover 
 3. Connect the charger to the board with an XT-60 cable to the orange port and the 4-cell balancing cable to the white port
