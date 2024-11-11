@@ -8,11 +8,8 @@ To start working with the robots you need:
 # Prepare the Host PC
 1. To use the GUI, install nodejs ([Node JS Prebuilt Installer](https://nodejs.org/en/download/prebuilt-installer))
 2. Clone the repository
-3. Navigate to /software/host/scioi_robot_manager/extensions/gui/nodejs_gui/frontend and open a terminal in the folder
-4. Execute `npm install` in the folder 
-5. Install Python 3.10
-6. Install the requirements listed in /software/host/scioi_robot_manager/requirements.txt
-7. Power and pair the bluetooth remote control to the host pc
+3. Navigate to `/software/host/RobotManager/` and execute the `install.py` script using Python 3.10 or 3.11
+4. Power and pair the bluetooth remote control to the host pc
 
 # Prepare the Network
 1. Power the WIFI Router
@@ -29,7 +26,7 @@ To start working with the robots you need:
 
 # Starting the Demo
 1. Power the robot
-2. On the host pc, navigate to /software/host/scioi_robot_manager/ and execute the `main.py` file using Python 3.10
+2. On the host pc, navigate to /software/host/RobotManager/ and execute the `SimpleJoystickControl.py` file using Python 3.10 or 3.11
 3. This should automatically open a browser window with the GUI
 4. Connect to the robot via ssh
 5. On the robot navigate to the software using `cd software`
